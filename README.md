@@ -86,6 +86,12 @@ Everything profiled for Scryfall is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Scryfall Agentic Access](https://apis.io/agentic-access/scryfall/scryfall-agentic-access/)
+
 #### JSON Schema (14)
 
 The data models the API reads and writes.
@@ -190,27 +196,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://scryfall.com/docs/api)
 - [API reference](https://scryfall.com/docs/api/cards)
 - [Pricing](https://scryfall.com/donate)
+- [Sign up](https://scryfall.com/register)
 - [Support](https://scryfall.com/contact)
 - [Changelog](https://scryfall.com/blog/category/api)
 - [Blog](https://scryfall.com/blog/category/api)
+- [Security](https://scryfall.com/settings/security)
 - [Terms of service](https://scryfall.com/docs/api)
 - [Privacy policy](https://scryfall.com/privacy)
 - [GitHub](https://github.com/scryfall)
 
 ## API Evangelist rating
 
-**Kin Score 48.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 56.6 |
+| Contract quality | 61.6 |
 | Contract governance | 23.5 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 65.5 |
-| Access clarity | 36.8 |
+| Access clarity | 42.6 |
 
-**Agent readiness 23.9** — agent-aware
+**Agent readiness 23.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -235,6 +243,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Government & Public Sector
 
